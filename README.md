@@ -65,11 +65,6 @@ erDiagram
     usuarios ||--o| psicologos : "possui perfil CRP"
     usuarios ||--o{ tokens_confirmacao_email : "verifica e-mail"
     usuarios ||--o{ tokens_recuperacao_senha : "recupera senha"
-    empresas ||--o{ usuarios : "gestor RH (opcional)"
-    empresas ||--o{ licencas_colaboradoras : "emite convites"
-    maes |o--o{ licencas_colaboradoras : "ativa se B2B (0..N)"
-    empresas ||--o{ cartas_rh : "recebe"
-    maes |o--o{ cartas_rh : "envia se B2B (0..N)"
     maes ||--o{ resgates_flores : "troca saldo"
     maes ||--o| responsaveis_legais : "ECA Art. 17"
     maes ||--o| onboarding_mae : "preferências"
@@ -79,6 +74,11 @@ erDiagram
     psicologos ||--o{ agendamentos : "atende"
     agendamentos ||--o| salas_reuniao : "gera sala"
     rodas_de_conversa ||--o{ participantes_roda : "participantes"
+    maes |o--o{ licencas_colaboradoras : "ativa convite (opcional)"
+    maes |o--o{ cartas_rh : "envia carta (opcional)"
+    empresas ||--o{ licencas_colaboradoras : "emite convites"
+    empresas ||--o{ cartas_rh : "recebe cartas"
+    usuarios }o--o| empresas : "somente gestor RH"
 ```
 
 > **Cadastro B2C independente & Firewall LGPD:** Uma mãe pode se cadastrar normalmente **sem vínculo com nenhuma empresa** (a relação com `licencas_colaboradoras` e `cartas_rh` é `0..N`, opcional). Além disso, **empresas não têm acesso às mães nem a dados clínicos individuais** — o RH visualiza apenas licenças emitidas e indicadores agregados com K-Anonimato ($K \ge 5$).
