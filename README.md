@@ -2,7 +2,7 @@
 
 Repositório dedicado à modelagem relacional, scripts SQL, decisões arquiteturais e controles de segurança de dados da plataforma **Florável** (Saúde Emocional Materna B2C & Corporativo B2B ESG).
 
-> 🔗 **Ecossistema:** [Front-end (`Froravel-Front`)](https://github.com/Daniellramos09/Froravel-Front) · [Back-end (`floravel-backend-api`)](https://github.com/Daniellramos09/floravel-backend-api) · [Plataforma Oficial](https://www.floravel.com.br)
+> 🔗 **Ecossistema:** [Front-end (`Froravel-Front`)](https://github.com/floravelprojeto/Froravel-Front) · [Back-end (`floravel-backend-api`)](https://github.com/floravelprojeto/floravel-backend-api) · [Plataforma Oficial](https://www.floravel.com.br)
 
 ---
 
