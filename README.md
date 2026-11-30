@@ -1,23 +1,23 @@
-# 🗄️ Florável — Arquitetura de Banco de Dados & Segurança (LGPD)
+#  Florável — Arquitetura de Banco de Dados & Segurança (LGPD)
 
 Repositório dedicado à modelagem relacional, scripts SQL, decisões arquiteturais e controles de segurança de dados da plataforma **Florável** (Saúde Emocional Materna B2C & Corporativo B2B ESG).
 
-> 🔗 **Ecossistema:** [Front-end (`Froravel-Front`)](https://github.com/floravelprojeto/Froravel-Front) · [Back-end (`floravel-backend-api`)](https://github.com/floravelprojeto/floravel-backend-api) · [Plataforma Oficial](https://www.floravel.com.br)
+>  **Ecossistema:** [Front-end (`Froravel-Front`)](https://github.com/floravelprojeto/Froravel-Front) · [Back-end (`floravel-backend-api`)](https://github.com/floravelprojeto/floravel-backend-api) · [Plataforma Oficial](https://www.floravel.com.br)
 
 ---
 
-## 📑 Índice
+##  Índice
 
-1. [☁️ Hospedagem & Ambientes](#️-hospedagem--ambientes)
-2. [🏛️ Decisões de Modelagem & Engenharia](#️-decisões-de-modelagem--engenharia)
-3. [🔐 Criptografia, Segurança & LGPD](#-criptografia-segurança--lgpd)
-4. [📐 Diagrama Entidade-Relacionamento (ER)](#-diagrama-entidade-relacionamento-er)
-5. [📋 Catálogo Completo das 21 Tabelas](#-catálogo-completo-das-21-tabelas)
-6. [📂 Scripts SQL Inclusos](#-scripts-sql-inclusos)
+1. [ Hospedagem & Ambientes](#️-hospedagem--ambientes)
+2. [ Decisões de Modelagem & Engenharia](#️-decisões-de-modelagem--engenharia)
+3. [ Criptografia, Segurança & LGPD](#-criptografia-segurança--lgpd)
+4. [ Diagrama Entidade-Relacionamento (ER)](#-diagrama-entidade-relacionamento-er)
+5. [ Catálogo Completo das 21 Tabelas](#-catálogo-completo-das-21-tabelas)
+6. [ Scripts SQL Inclusos](#-scripts-sql-inclusos)
 
 ---
 
-## ☁️ Hospedagem & Ambientes
+##  Hospedagem & Ambientes
 
 | Ambiente | SGBD | Onde Roda | Isolamento de Rede |
 | :--- | :--- | :--- | :--- |
@@ -28,7 +28,7 @@ Repositório dedicado à modelagem relacional, scripts SQL, decisões arquitetur
 
 ---
 
-## 🏛️ Decisões de Modelagem & Engenharia
+##  Decisões de Modelagem & Engenharia
 
 1. **Chaves Primárias UUID v4 (`VARCHAR(36)`):**
    * Todas as entidades usam UUID v4 gerado pela aplicação (`GenerationType.UUID`), impedindo ataques de enumeração sequencial (`/api/maes/1`, `/2`, `/3`...) e facilitando futura distribuição.
@@ -44,7 +44,7 @@ Repositório dedicado à modelagem relacional, scripts SQL, decisões arquitetur
 
 ---
 
-## 🔐 Criptografia, Segurança & LGPD
+##  Criptografia, Segurança & LGPD
 
 | Camada | Tecnologia / Técnica | Onde é Aplicado |
 | :--- | :--- | :--- |
@@ -57,7 +57,7 @@ Repositório dedicado à modelagem relacional, scripts SQL, decisões arquitetur
 
 ---
 
-## 📐 Diagrama Entidade-Relacionamento (ER)
+##  Diagrama Entidade-Relacionamento (ER)
 
 ```mermaid
 erDiagram
@@ -85,7 +85,7 @@ erDiagram
 
 ---
 
-## 📋 Catálogo Completo das 21 Tabelas
+##  Catálogo Completo das 21 Tabelas
 
 ### 1. Identidade, Autenticação & Contas
 | Tabela | Finalidade |
@@ -126,7 +126,7 @@ erDiagram
 
 ---
 
-## 📂 Scripts SQL Inclusos
+##  Scripts SQL Inclusos
 
 ```text
 banco-dados-floravel/
